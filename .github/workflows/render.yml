@@ -1,0 +1,127 @@
+name: Render Kursk Submarine (2K)
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    name: range ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - { name: "00", start: "0", end: "91", range: "0-91" }
+          - { name: "01", start: "92", end: "183", range: "92-183" }
+          - { name: "02", start: "184", end: "275", range: "184-275" }
+          - { name: "03", start: "276", end: "367", range: "276-367" }
+          - { name: "04", start: "368", end: "459", range: "368-459" }
+          - { name: "05", start: "460", end: "551", range: "460-551" }
+          - { name: "06", start: "552", end: "643", range: "552-643" }
+          - { name: "07", start: "644", end: "735", range: "644-735" }
+          - { name: "08", start: "736", end: "827", range: "736-827" }
+          - { name: "09", start: "828", end: "919", range: "828-919" }
+          - { name: "10", start: "920", end: "1011", range: "920-1011" }
+          - { name: "11", start: "1012", end: "1103", range: "1012-1103" }
+          - { name: "12", start: "1104", end: "1195", range: "1104-1195" }
+          - { name: "13", start: "1196", end: "1287", range: "1196-1287" }
+          - { name: "14", start: "1288", end: "1379", range: "1288-1379" }
+          - { name: "15", start: "1380", end: "1471", range: "1380-1471" }
+          - { name: "16", start: "1472", end: "1563", range: "1472-1563" }
+          - { name: "17", start: "1564", end: "1655", range: "1564-1655" }
+          - { name: "18", start: "1656", end: "1746", range: "1656-1746" }
+          - { name: "19", start: "1747", end: "1837", range: "1747-1837" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install dependencies
+        working-directory: remotion
+        run: npm ci
+      - name: Install Chrome Headless Shell
+        working-directory: remotion
+        run: |
+          npx remotion browser ensure
+          BIN=$(find ~/.cache/remotion -name chrome-headless-shell -type f 2>/dev/null | head -1 || true)
+          if [ -n "$BIN" ]; then echo "CHROME_BIN=$BIN" >> "$GITHUB_ENV"; echo "chrome: $BIN"; fi
+      - name: Render frames ${{ matrix.range }} (env mode)
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.3333"
+        run: node scripts/render-frames.mjs
+      - name: Upload frames backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.name }}
+          path: remotion/out/frames/
+          retention-days: 7
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Encode range to mp4
+        working-directory: remotion
+        env:
+          START: ${{ matrix.start }}
+          END: ${{ matrix.end }}
+        run: |
+          # image2 demuxer: -framerate 30 BEFORE -i, frames are %05d.jpeg
+          COUNT=$((END - START + 1))
+          ffmpeg -y -v error -framerate 30 -start_number "$START" -i out/frames/%05d.jpeg -frames:v "$COUNT" -c:v libx264 -crf 16 -pix_fmt yuv420p "range-${{ matrix.name }}.mp4"
+          GOT=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=noprint_wrappers=1:nokey=1 "range-${{ matrix.name }}.mp4" | tr -dc '0-9')
+          echo "range ${{ matrix.range }} encoded, frames=$GOT"
+          test "$GOT" = "$COUNT"
+      - name: Upload range mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: range-${{ matrix.name }}
+          path: remotion/range-${{ matrix.name }}.mp4
+          retention-days: 7
+  stitch:
+    name: stitch + mux + QA
+    needs: render
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Check the audio mix exists
+        run: |
+          test -f audio/mix.wav || { echo "ERROR: audio/mix.wav not built yet"; exit 1; }
+      - name: Download all range mp4s
+        uses: actions/download-artifact@v4
+        with:
+          pattern: range-*
+          merge-multiple: true
+          path: ranges
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Concatenate, mux audio, QA
+        run: |
+          python3 -m pip install -q numpy pillow
+          ls "$PWD"/ranges/range-*.mp4 | sort | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
+          ffmpeg -y -v error -f concat -safe 0 -i /tmp/concat.txt -c copy silent.mp4
+          ffmpeg -y -v error -i silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k kursk-video.mp4
+          ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames,width,height,r_frame_rate -show_entries format=duration,size -of default=nw=1 kursk-video.mp4
+          python3 remotion/scripts/short_qa.py kursk-video.mp4 out/kursk/qa shots.json
+      - name: Upload final mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: kursk-final
+          path: kursk-video.mp4
+          retention-days: 7
+      - name: Publish Release v1.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view v1.0 >/dev/null 2>&1 || gh release create v1.0 --title "Kursk Submarine" --notes "2K cartoon 3D short, 1838 frames"
+          gh release upload v1.0 kursk-video.mp4 --clobber
