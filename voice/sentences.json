@@ -1,0 +1,133 @@
+{
+ "full_duration": 61.26125,
+ "sentence_sum_raw": 66.405833,
+ "scale": 0.9225281459838023,
+ "sentences": [
+  {
+   "sentence": "Twenty-three sailors tapped from a sunken giant, hoping the world could hear.",
+   "start": 0.0,
+   "end": 3.788,
+   "duration": 3.788,
+   "words": 12
+  },
+  {
+   "sentence": "On twelfth August two thousand, Russia's Kursk joined a huge Barents Sea exercise.",
+   "start": 3.788,
+   "end": 8.04,
+   "duration": 4.252,
+   "words": 13
+  },
+  {
+   "sentence": "An Oscar-two giant, twice a jumbo jet's length, she carried one hundred and eighteen people.",
+   "start": 8.04,
+   "end": 12.675,
+   "duration": 4.635,
+   "words": 15
+  },
+  {
+   "sentence": "Inside a practice torpedo, concentrated hydrogen peroxide leaked through a faulty weld.",
+   "start": 12.675,
+   "end": 16.9,
+   "duration": 4.225,
+   "words": 12
+  },
+  {
+   "sentence": "It exploded.",
+   "start": 16.9,
+   "end": 18.118,
+   "duration": 1.218,
+   "words": 2
+  },
+  {
+   "sentence": "Two minutes later, a second blast left her one hundred and eight metres down.",
+   "start": 18.118,
+   "end": 21.414,
+   "duration": 3.296,
+   "words": 14
+  },
+  {
+   "sentence": "Twenty-three men reached the rear compartment, sealed the door, and waited in darkness.",
+   "start": 21.414,
+   "end": 25.611,
+   "duration": 4.198,
+   "words": 13
+  },
+  {
+   "sentence": "Luckily, rescue bells and ships came.",
+   "start": 25.611,
+   "end": 27.786,
+   "duration": 2.175,
+   "words": 6
+  },
+  {
+   "sentence": "Unluckily, rough seas and poor visibility defeated them.",
+   "start": 27.786,
+   "end": 30.781,
+   "duration": 2.995,
+   "words": 8
+  },
+  {
+   "sentence": "For four days, bells tried docking with her escape hatch, but none could seal.",
+   "start": 30.781,
+   "end": 34.596,
+   "duration": 3.815,
+   "words": 14
+  },
+  {
+   "sentence": "British and Norwegian divers finally opened it, and found no one alive to rescue.",
+   "start": 34.596,
+   "end": 38.52,
+   "duration": 3.924,
+   "words": 14
+  },
+  {
+   "sentence": "Peroxide was like a shaken fizzy bottle: trapped gas bursting out too fast.",
+   "start": 38.52,
+   "end": 42.581,
+   "duration": 4.061,
+   "words": 13
+  },
+  {
+   "sentence": "Dmitri Kolesnikov's note listed all twenty-three names, asking everyone not to despair.",
+   "start": 42.581,
+   "end": 46.861,
+   "duration": 4.28,
+   "words": 12
+  },
+  {
+   "sentence": "All one hundred and eighteen died.",
+   "start": 46.861,
+   "end": 48.68,
+   "duration": 1.82,
+   "words": 6
+  },
+  {
+   "sentence": "We remember them plainly, and with respect.",
+   "start": 48.68,
+   "end": 51.019,
+   "duration": 2.339,
+   "words": 7
+  },
+  {
+   "sentence": "In two thousand and one, Kursk was raised and brought home to their families.",
+   "start": 51.019,
+   "end": 54.315,
+   "duration": 3.296,
+   "words": 14
+  },
+  {
+   "sentence": "Flowers and candles now keep their names in light, never forgotten below.",
+   "start": 54.315,
+   "end": 57.556,
+   "duration": 3.241,
+   "words": 12
+  },
+  {
+   "sentence": "Listen sooner, help faster: behind every hull are people waiting to come home.",
+   "start": 57.556,
+   "end": 61.261,
+   "duration": 3.706,
+   "words": 13
+  }
+ ]
+}

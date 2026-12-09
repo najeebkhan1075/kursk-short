@@ -1,0 +1,1002 @@
+[
+ {
+  "word": "Twenty-three",
+  "start": 0.0,
+  "end": 0.558
+ },
+ {
+  "word": "sailors",
+  "start": 0.598,
+  "end": 0.941
+ },
+ {
+  "word": "tapped",
+  "start": 0.981,
+  "end": 1.282
+ },
+ {
+  "word": "from",
+  "start": 1.322,
+  "end": 1.536
+ },
+ {
+  "word": "a",
+  "start": 1.576,
+  "end": 1.662
+ },
+ {
+  "word": "sunken",
+  "start": 1.702,
+  "end": 2.003
+ },
+ {
+  "word": "giant,",
+  "start": 2.043,
+  "end": 2.343
+ },
+ {
+  "word": "hoping",
+  "start": 2.383,
+  "end": 2.683
+ },
+ {
+  "word": "the",
+  "start": 2.723,
+  "end": 2.895
+ },
+ {
+  "word": "world",
+  "start": 2.935,
+  "end": 3.193
+ },
+ {
+  "word": "could",
+  "start": 3.233,
+  "end": 3.49
+ },
+ {
+  "word": "hear.",
+  "start": 3.53,
+  "end": 3.788
+ },
+ {
+  "word": "On",
+  "start": 3.788,
+  "end": 3.924
+ },
+ {
+  "word": "twelfth",
+  "start": 3.964,
+  "end": 4.328
+ },
+ {
+  "word": "August",
+  "start": 4.368,
+  "end": 4.686
+ },
+ {
+  "word": "two",
+  "start": 4.726,
+  "end": 4.907
+ },
+ {
+  "word": "thousand,",
+  "start": 4.947,
+  "end": 5.402
+ },
+ {
+  "word": "Russia's",
+  "start": 5.442,
+  "end": 5.851
+ },
+ {
+  "word": "Kursk",
+  "start": 5.891,
+  "end": 6.164
+ },
+ {
+  "word": "joined",
+  "start": 6.204,
+  "end": 6.522
+ },
+ {
+  "word": "a",
+  "start": 6.562,
+  "end": 6.653
+ },
+ {
+  "word": "huge",
+  "start": 6.693,
+  "end": 6.92
+ },
+ {
+  "word": "Barents",
+  "start": 6.96,
+  "end": 7.324
+ },
+ {
+  "word": "Sea",
+  "start": 7.364,
+  "end": 7.545
+ },
+ {
+  "word": "exercise.",
+  "start": 7.585,
+  "end": 8.04
+ },
+ {
+  "word": "An",
+  "start": 8.04,
+  "end": 8.171
+ },
+ {
+  "word": "Oscar-two",
+  "start": 8.211,
+  "end": 8.649
+ },
+ {
+  "word": "giant,",
+  "start": 8.689,
+  "end": 8.996
+ },
+ {
+  "word": "twice",
+  "start": 9.036,
+  "end": 9.299
+ },
+ {
+  "word": "a",
+  "start": 9.339,
+  "end": 9.427
+ },
+ {
+  "word": "jumbo",
+  "start": 9.467,
+  "end": 9.73
+ },
+ {
+  "word": "jet's",
+  "start": 9.77,
+  "end": 10.033
+ },
+ {
+  "word": "length,",
+  "start": 10.073,
+  "end": 10.423
+ },
+ {
+  "word": "she",
+  "start": 10.463,
+  "end": 10.638
+ },
+ {
+  "word": "carried",
+  "start": 10.678,
+  "end": 11.029
+ },
+ {
+  "word": "one",
+  "start": 11.069,
+  "end": 11.244
+ },
+ {
+  "word": "hundred",
+  "start": 11.284,
+  "end": 11.635
+ },
+ {
+  "word": "and",
+  "start": 11.675,
+  "end": 11.85
+ },
+ {
+  "word": "eighteen",
+  "start": 11.89,
+  "end": 12.284
+ },
+ {
+  "word": "people.",
+  "start": 12.324,
+  "end": 12.675
+ },
+ {
+  "word": "Inside",
+  "start": 12.675,
+  "end": 12.976
+ },
+ {
+  "word": "a",
+  "start": 13.016,
+  "end": 13.102
+ },
+ {
+  "word": "practice",
+  "start": 13.142,
+  "end": 13.529
+ },
+ {
+  "word": "torpedo,",
+  "start": 13.569,
+  "end": 13.956
+ },
+ {
+  "word": "concentrated",
+  "start": 13.996,
+  "end": 14.555
+ },
+ {
+  "word": "hydrogen",
+  "start": 14.595,
+  "end": 14.982
+ },
+ {
+  "word": "peroxide",
+  "start": 15.022,
+  "end": 15.409
+ },
+ {
+  "word": "leaked",
+  "start": 15.449,
+  "end": 15.751
+ },
+ {
+  "word": "through",
+  "start": 15.791,
+  "end": 16.135
+ },
+ {
+  "word": "a",
+  "start": 16.175,
+  "end": 16.261
+ },
+ {
+  "word": "faulty",
+  "start": 16.301,
+  "end": 16.602
+ },
+ {
+  "word": "weld.",
+  "start": 16.642,
+  "end": 16.9
+ },
+ {
+  "word": "It",
+  "start": 16.9,
+  "end": 17.172
+ },
+ {
+  "word": "exploded.",
+  "start": 17.212,
+  "end": 18.118
+ },
+ {
+  "word": "Two",
+  "start": 18.118,
+  "end": 18.26
+ },
+ {
+  "word": "minutes",
+  "start": 18.3,
+  "end": 18.585
+ },
+ {
+  "word": "later,",
+  "start": 18.625,
+  "end": 18.874
+ },
+ {
+  "word": "a",
+  "start": 18.914,
+  "end": 18.985
+ },
+ {
+  "word": "second",
+  "start": 19.025,
+  "end": 19.274
+ },
+ {
+  "word": "blast",
+  "start": 19.314,
+  "end": 19.528
+ },
+ {
+  "word": "left",
+  "start": 19.568,
+  "end": 19.746
+ },
+ {
+  "word": "her",
+  "start": 19.786,
+  "end": 19.928
+ },
+ {
+  "word": "one",
+  "start": 19.968,
+  "end": 20.11
+ },
+ {
+  "word": "hundred",
+  "start": 20.15,
+  "end": 20.435
+ },
+ {
+  "word": "and",
+  "start": 20.475,
+  "end": 20.617
+ },
+ {
+  "word": "eight",
+  "start": 20.657,
+  "end": 20.871
+ },
+ {
+  "word": "metres",
+  "start": 20.911,
+  "end": 21.16
+ },
+ {
+  "word": "down.",
+  "start": 21.2,
+  "end": 21.414
+ },
+ {
+  "word": "Twenty-three",
+  "start": 21.414,
+  "end": 21.963
+ },
+ {
+  "word": "men",
+  "start": 22.003,
+  "end": 22.172
+ },
+ {
+  "word": "reached",
+  "start": 22.212,
+  "end": 22.55
+ },
+ {
+  "word": "the",
+  "start": 22.59,
+  "end": 22.759
+ },
+ {
+  "word": "rear",
+  "start": 22.799,
+  "end": 23.01
+ },
+ {
+  "word": "compartment,",
+  "start": 23.05,
+  "end": 23.599
+ },
+ {
+  "word": "sealed",
+  "start": 23.639,
+  "end": 23.935
+ },
+ {
+  "word": "the",
+  "start": 23.975,
+  "end": 24.144
+ },
+ {
+  "word": "door,",
+  "start": 24.184,
+  "end": 24.437
+ },
+ {
+  "word": "and",
+  "start": 24.477,
+  "end": 24.646
+ },
+ {
+  "word": "waited",
+  "start": 24.686,
+  "end": 24.982
+ },
+ {
+  "word": "in",
+  "start": 25.022,
+  "end": 25.149
+ },
+ {
+  "word": "darkness.",
+  "start": 25.189,
+  "end": 25.611
+ },
+ {
+  "word": "Luckily,",
+  "start": 25.611,
+  "end": 26.079
+ },
+ {
+  "word": "rescue",
+  "start": 26.119,
+  "end": 26.483
+ },
+ {
+  "word": "bells",
+  "start": 26.523,
+  "end": 26.835
+ },
+ {
+  "word": "and",
+  "start": 26.875,
+  "end": 27.082
+ },
+ {
+  "word": "ships",
+  "start": 27.122,
+  "end": 27.434
+ },
+ {
+  "word": "came.",
+  "start": 27.474,
+  "end": 27.786
+ },
+ {
+  "word": "Unluckily,",
+  "start": 27.786,
+  "end": 28.31
+ },
+ {
+  "word": "rough",
+  "start": 28.35,
+  "end": 28.636
+ },
+ {
+  "word": "seas",
+  "start": 28.676,
+  "end": 28.914
+ },
+ {
+  "word": "and",
+  "start": 28.954,
+  "end": 29.144
+ },
+ {
+  "word": "poor",
+  "start": 29.184,
+  "end": 29.423
+ },
+ {
+  "word": "visibility",
+  "start": 29.463,
+  "end": 29.987
+ },
+ {
+  "word": "defeated",
+  "start": 30.027,
+  "end": 30.455
+ },
+ {
+  "word": "them.",
+  "start": 30.495,
+  "end": 30.781
+ },
+ {
+  "word": "For",
+  "start": 30.781,
+  "end": 30.948
+ },
+ {
+  "word": "four",
+  "start": 30.988,
+  "end": 31.196
+ },
+ {
+  "word": "days,",
+  "start": 31.236,
+  "end": 31.487
+ },
+ {
+  "word": "bells",
+  "start": 31.527,
+  "end": 31.777
+ },
+ {
+  "word": "tried",
+  "start": 31.817,
+  "end": 32.067
+ },
+ {
+  "word": "docking",
+  "start": 32.107,
+  "end": 32.441
+ },
+ {
+  "word": "with",
+  "start": 32.481,
+  "end": 32.689
+ },
+ {
+  "word": "her",
+  "start": 32.729,
+  "end": 32.896
+ },
+ {
+  "word": "escape",
+  "start": 32.936,
+  "end": 33.228
+ },
+ {
+  "word": "hatch,",
+  "start": 33.268,
+  "end": 33.56
+ },
+ {
+  "word": "but",
+  "start": 33.6,
+  "end": 33.767
+ },
+ {
+  "word": "none",
+  "start": 33.807,
+  "end": 34.015
+ },
+ {
+  "word": "could",
+  "start": 34.055,
+  "end": 34.306
+ },
+ {
+  "word": "seal.",
+  "start": 34.346,
+  "end": 34.596
+ },
+ {
+  "word": "British",
+  "start": 34.596,
+  "end": 34.928
+ },
+ {
+  "word": "and",
+  "start": 34.968,
+  "end": 35.134
+ },
+ {
+  "word": "Norwegian",
+  "start": 35.174,
+  "end": 35.589
+ },
+ {
+  "word": "divers",
+  "start": 35.629,
+  "end": 35.92
+ },
+ {
+  "word": "finally",
+  "start": 35.96,
+  "end": 36.292
+ },
+ {
+  "word": "opened",
+  "start": 36.332,
+  "end": 36.623
+ },
+ {
+  "word": "it,",
+  "start": 36.663,
+  "end": 36.829
+ },
+ {
+  "word": "and",
+  "start": 36.869,
+  "end": 37.035
+ },
+ {
+  "word": "found",
+  "start": 37.075,
+  "end": 37.324
+ },
+ {
+  "word": "no",
+  "start": 37.364,
+  "end": 37.488
+ },
+ {
+  "word": "one",
+  "start": 37.528,
+  "end": 37.694
+ },
+ {
+  "word": "alive",
+  "start": 37.734,
+  "end": 37.984
+ },
+ {
+  "word": "to",
+  "start": 38.024,
+  "end": 38.148
+ },
+ {
+  "word": "rescue.",
+  "start": 38.188,
+  "end": 38.52
+ },
+ {
+  "word": "Peroxide",
+  "start": 38.52,
+  "end": 38.944
+ },
+ {
+  "word": "was",
+  "start": 38.984,
+  "end": 39.173
+ },
+ {
+  "word": "like",
+  "start": 39.213,
+  "end": 39.448
+ },
+ {
+  "word": "a",
+  "start": 39.488,
+  "end": 39.583
+ },
+ {
+  "word": "shaken",
+  "start": 39.623,
+  "end": 39.952
+ },
+ {
+  "word": "fizzy",
+  "start": 39.992,
+  "end": 40.275
+ },
+ {
+  "word": "bottle:",
+  "start": 40.315,
+  "end": 40.692
+ },
+ {
+  "word": "trapped",
+  "start": 40.732,
+  "end": 41.109
+ },
+ {
+  "word": "gas",
+  "start": 41.149,
+  "end": 41.337
+ },
+ {
+  "word": "bursting",
+  "start": 41.377,
+  "end": 41.801
+ },
+ {
+  "word": "out",
+  "start": 41.841,
+  "end": 42.03
+ },
+ {
+  "word": "too",
+  "start": 42.07,
+  "end": 42.258
+ },
+ {
+  "word": "fast.",
+  "start": 42.298,
+  "end": 42.581
+ },
+ {
+  "word": "Dmitri",
+  "start": 42.581,
+  "end": 42.887
+ },
+ {
+  "word": "Kolesnikov's",
+  "start": 42.927,
+  "end": 43.494
+ },
+ {
+  "word": "note",
+  "start": 43.534,
+  "end": 43.752
+ },
+ {
+  "word": "listed",
+  "start": 43.792,
+  "end": 44.097
+ },
+ {
+  "word": "all",
+  "start": 44.137,
+  "end": 44.312
+ },
+ {
+  "word": "twenty-three",
+  "start": 44.352,
+  "end": 44.919
+ },
+ {
+  "word": "names,",
+  "start": 44.959,
+  "end": 45.265
+ },
+ {
+  "word": "asking",
+  "start": 45.305,
+  "end": 45.61
+ },
+ {
+  "word": "everyone",
+  "start": 45.65,
+  "end": 46.043
+ },
+ {
+  "word": "not",
+  "start": 46.083,
+  "end": 46.257
+ },
+ {
+  "word": "to",
+  "start": 46.297,
+  "end": 46.428
+ },
+ {
+  "word": "despair.",
+  "start": 46.468,
+  "end": 46.861
+ },
+ {
+  "word": "All",
+  "start": 46.861,
+  "end": 47.046
+ },
+ {
+  "word": "one",
+  "start": 47.086,
+  "end": 47.271
+ },
+ {
+  "word": "hundred",
+  "start": 47.311,
+  "end": 47.681
+ },
+ {
+  "word": "and",
+  "start": 47.721,
+  "end": 47.906
+ },
+ {
+  "word": "eighteen",
+  "start": 47.946,
+  "end": 48.363
+ },
+ {
+  "word": "died.",
+  "start": 48.403,
+  "end": 48.68
+ },
+ {
+  "word": "We",
+  "start": 48.68,
+  "end": 48.823
+ },
+ {
+  "word": "remember",
+  "start": 48.863,
+  "end": 49.293
+ },
+ {
+  "word": "them",
+  "start": 49.333,
+  "end": 49.571
+ },
+ {
+  "word": "plainly,",
+  "start": 49.611,
+  "end": 50.041
+ },
+ {
+  "word": "and",
+  "start": 50.081,
+  "end": 50.271
+ },
+ {
+  "word": "with",
+  "start": 50.311,
+  "end": 50.55
+ },
+ {
+  "word": "respect.",
+  "start": 50.59,
+  "end": 51.019
+ },
+ {
+  "word": "In",
+  "start": 51.019,
+  "end": 51.126
+ },
+ {
+  "word": "two",
+  "start": 51.166,
+  "end": 51.308
+ },
+ {
+  "word": "thousand",
+  "start": 51.348,
+  "end": 51.668
+ },
+ {
+  "word": "and",
+  "start": 51.708,
+  "end": 51.851
+ },
+ {
+  "word": "one,",
+  "start": 51.891,
+  "end": 52.069
+ },
+ {
+  "word": "Kursk",
+  "start": 52.109,
+  "end": 52.322
+ },
+ {
+  "word": "was",
+  "start": 52.362,
+  "end": 52.505
+ },
+ {
+  "word": "raised",
+  "start": 52.545,
+  "end": 52.794
+ },
+ {
+  "word": "and",
+  "start": 52.834,
+  "end": 52.976
+ },
+ {
+  "word": "brought",
+  "start": 53.016,
+  "end": 53.301
+ },
+ {
+  "word": "home",
+  "start": 53.341,
+  "end": 53.519
+ },
+ {
+  "word": "to",
+  "start": 53.559,
+  "end": 53.665
+ },
+ {
+  "word": "their",
+  "start": 53.705,
+  "end": 53.919
+ },
+ {
+  "word": "families.",
+  "start": 53.959,
+  "end": 54.315
+ },
+ {
+  "word": "Flowers",
+  "start": 54.315,
+  "end": 54.618
+ },
+ {
+  "word": "and",
+  "start": 54.658,
+  "end": 54.809
+ },
+ {
+  "word": "candles",
+  "start": 54.849,
+  "end": 55.152
+ },
+ {
+  "word": "now",
+  "start": 55.192,
+  "end": 55.343
+ },
+ {
+  "word": "keep",
+  "start": 55.383,
+  "end": 55.572
+ },
+ {
+  "word": "their",
+  "start": 55.612,
+  "end": 55.839
+ },
+ {
+  "word": "names",
+  "start": 55.879,
+  "end": 56.107
+ },
+ {
+  "word": "in",
+  "start": 56.147,
+  "end": 56.26
+ },
+ {
+  "word": "light,",
+  "start": 56.3,
+  "end": 56.565
+ },
+ {
+  "word": "never",
+  "start": 56.605,
+  "end": 56.832
+ },
+ {
+  "word": "forgotten",
+  "start": 56.872,
+  "end": 57.251
+ },
+ {
+  "word": "below.",
+  "start": 57.291,
+  "end": 57.556
+ },
+ {
+  "word": "Listen",
+  "start": 57.556,
+  "end": 57.841
+ },
+ {
+  "word": "sooner,",
+  "start": 57.881,
+  "end": 58.208
+ },
+ {
+  "word": "help",
+  "start": 58.248,
+  "end": 58.452
+ },
+ {
+  "word": "faster:",
+  "start": 58.492,
+  "end": 58.819
+ },
+ {
+  "word": "behind",
+  "start": 58.859,
+  "end": 59.145
+ },
+ {
+  "word": "every",
+  "start": 59.185,
+  "end": 59.43
+ },
+ {
+  "word": "hull",
+  "start": 59.47,
+  "end": 59.674
+ },
+ {
+  "word": "are",
+  "start": 59.714,
+  "end": 59.877
+ },
+ {
+  "word": "people",
+  "start": 59.917,
+  "end": 60.203
+ },
+ {
+  "word": "waiting",
+  "start": 60.243,
+  "end": 60.57
+ },
+ {
+  "word": "to",
+  "start": 60.61,
+  "end": 60.732
+ },
+ {
+  "word": "come",
+  "start": 60.772,
+  "end": 60.976
+ },
+ {
+  "word": "home.",
+  "start": 61.016,
+  "end": 61.261
+ }
+]
